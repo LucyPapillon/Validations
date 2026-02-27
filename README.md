@@ -1,2 +1,2 @@
 # Validations
-This repo contains validation functions
+This repository contains validation functions
